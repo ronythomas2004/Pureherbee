@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="100% Pure & Natural Honey from Trusted Beekeepers. Premium honey products sourced naturally and ethically.">
+    <title>Pureherbee - 100% Pure & Natural Honey</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+    <!-- Preloader -->
+    <!-- Loader -->
+    <div id="loader">
+        <div class="bee-wrapper-x">
+            <div class="bee-wrapper-y">
+                <img src="assets/bee.png" alt="Loading..." class="bee" />
+            </div>
+        </div>
+        <p class="loader-text">Pureherbee is gathering nectar...</p>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#home" class="navbar-logo">
+                <div class="logo-icon">
+                    <img src="assets/logo.png" alt="Pureherbee Logo">
+                </div>
+                <!-- <span>Pureherbee</span> -->
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#about" class="nav-link">About</a>
+                <!-- <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#testimonials" class="nav-link">Reviews</a> -->
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#products" class="mobile-nav-link">Products</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <!-- <a href="#gallery" class="mobile-nav-link">Gallery</a>
+            <a href="#testimonials" class="mobile-nav-link">Reviews</a> -->
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-carousel">
+        <div class="carousel-container">
+            <!-- Slide 1 -->
+            <div class="carousel-slide active">
+                <video class="slide-bg" autoplay muted loop playsinline poster="assets/img1.jpeg" timeout="5">
+                    <source src="assets/video1.mp4" type="video/mp4">
+                </video>
+                <div class="slide-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title">Naturally <span style="color: #ffc107;">Sweet</span>. Perfectly Convenient.
+                    </h1>
+                    <p class="hero-subtitle">Pure Honey Sticks</p>
+                    <p class="hero-description">
+                        Hygienically packed honey sticks made for easy, mess-free enjoyment anytime.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#products" class="btn btn-primary">View Products</a>
+                        <a href="https://wa.me/9061320202?text=Hi%20I%20want%20to%20order%20honey"
+                            class="btn btn-secondary" target="_blank">Order on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide">
+                <div class="slide-bg" style="background-image: url('assets/img9.png');"></div>
+                <div class="slide-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title"><span style="color: #ffc107;">Sweetness</span> You Can Take Anywhere</h1>
+                    <p class="hero-subtitle">On-the-Go Sweetness</p>
+                    <p class="hero-description">
+                        Single-serve honey sticks designed for travel, work, and everyday moments.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide">
+                <video class="slide-bg" autoplay muted loop playsinline poster="assets/img3.jpeg" timeout="5">
+                    <source src="assets/video2.mp4" type="video/mp4">
+                </video>
+                <div class="slide-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title"><span style="color: #ffc107;">Pure</span> Sweetness for Everyday Use</h1>
+                    <p class="hero-subtitle">Natural Routine</p>
+                    <p class="hero-description">
+                        Carefully packed honey sticks that bring natural sweetness into your daily routine.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-slide">
+                <div class="slide-bg" style="background-image: url('assets/img4.jpeg');"></div>
+                <div class="slide-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title">Everyday <span style="color: #ffc107;">Sweetness</span>, Made Easy</h1>
+                    <p class="hero-subtitle">Modern Lifestyle</p>
+                    <p class="hero-description">
+                        Convenient honey sticks crafted to fit seamlessly into modern lifestyles.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Carousel Navigation -->
+            <div class="carousel-nav">
+                <button class="carousel-prev" aria-label="Previous slide">
+                    <i data-lucide="chevron-left"></i>
+                </button>
+                <button class="carousel-next" aria-label="Next slide">
+                    <i data-lucide="chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Carousel Dots -->
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header" data-animation="reveal-up">
+                <h2>Honey Sticks Collection</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card stagger-1" data-animation="zoom-in">
+                    <div class="product-image">
+                        <img src="assets/img6.1.png" alt="Honey Stick">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honey Stick</h3>
+                        <p>Pure honey packed in a convenient, single-serve stick.</p>
+                        <div class="product-action">
+                            <a href="https://wa.me/9061320202?text=Hi%20I%20want%20to%20order%20Pure%20Honey%20Sticks"
+                                class="btn btn-whatsapp" target="_blank">Order via WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card stagger-2" data-animation="zoom-in">
+                    <div class="product-image">
+                        <img src="assets/img9.png" alt="Ginger Honey Stick">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ginger Honey Stick</h3>
+                        <p>Honey blended with ginger, packed for easy and everyday use.</p>
+                        <div class="product-action">
+                            <a href="https://wa.me/9061320202?text=Hi%20I%20want%20to%20order%20Ginger%20Honey%20Sticks"
+                                class="btn btn-whatsapp" target="_blank">Order via WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card stagger-3" data-animation="zoom-in">
+                    <div class="product-image">
+                        <img src="assets/img8.png" alt="Garlic Honey Stick">
+                    </div>
+                    <div class="product-info">
+                        <h3>Garlic Honey Stick</h3>
+                        <p>A unique combination of honey and garlic in a convenient stick format.</p>
+                        <div class="product-action">
+                            <a href="https://wa.me/9061320202?text=Hi%20I%20want%20to%20order%20Garlic%20Honey%20Sticks"
+                                class="btn btn-whatsapp" target="_blank">Order via WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutritional Composition & Benefits Section -->
+    <section id="composition-benefits" class="info-section">
+        <div class="container">
+            <div class="section-header" data-animation="reveal-up">
+                <h2>Nutritional Composition & Product Benefits</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card" data-animation="fade-right">
+                    <h3>1. Nutritional Composition</h3>
+                    <!-- <details class="accordion"> -->
+                        <summary>
+                            <span>Nutritional Composition of Honey</span>
+                            <!-- <i data-lucide="chevron-down" class="accordion-chevron"></i> -->
+                        </summary>
+                        <div class="accordion-body">
+                            <p>Honey naturally contains carbohydrates such as glucose and fructose, along with small
+                                amounts of minerals, amino acids, and vitamins. The composition may vary depending on
+                                source and processing.</p>
+                            <ul class="info-list">
+                                <li>Glucose & Dextrose</li>
+                                <li>Fructose</li>
+                                <li>Natural sugars </li>
+                                <li>Water content</li>
+                                <li>Minerals </li>
+                                <li>Amino acids & vitamins </li>
+                            </ul>
+                            <!-- <p class="info-note">Percentages are not listed unless lab-certified.</p> -->
+                        </div>
+                    </details>
+                </div>
+
+                <div class="info-card" data-animation="fade-left">
+                    <h3>2. Product Benefits</h3>
+                    <div class="benefits-accordion">
+                        <details class="accordion">
+                            <summary>
+                                <span><i data-lucide="droplet"></i> Honey Stick</span>
+                                <i data-lucide="chevron-down" class="accordion-chevron"></i>
+                            </summary>
+                            <div class="accordion-body">
+                                <h4>Benefits of Honey</h4>
+                                <ul class="info-list">
+                                    <li>Naturally sweet alternative to refined sugar</li>
+                                    <li>Commonly used in traditional diets</li>
+                                    <li>Adds flavor and sweetness to daily foods</li>
+                                    <li>Suitable for convenient, on-the-go consumption</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="accordion">
+                            <summary>
+                                <span><i data-lucide="flame"></i> Ginger Honey Stick</span>
+                                <i data-lucide="chevron-down" class="accordion-chevron"></i>
+                            </summary>
+                            <div class="accordion-body">
+                                <h4>Benefits of Ginger Honey</h4>
+                                <ul class="info-list">
+                                    <li>Combines the natural sweetness of honey with ginger</li>
+                                    <li>Commonly included in traditional food practices</li>
+                                    <li>Enjoyed for its distinct taste and aroma</li>
+                                    <li>Very effective for cough, throat pain, cold & Chest Congestion and Good digestion</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="accordion">
+                            <summary>
+                                <span><i data-lucide="leaf"></i> Garlic Honey Stick</span>
+                                <i data-lucide="chevron-down" class="accordion-chevron"></i>
+                            </summary>
+                            <div class="accordion-body">
+                                <h4>Benefits of Garlic Honey</h4>
+                                <ul class="info-list">
+                                    <li>A unique blend of honey and garlic</li>
+                                    <li>Traditionally consumed in small quantities</li>
+                                    <li>Controls Cholesterol levels</li>
+                                    <li>Solution for Digestive issues</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="accordion">
+                            <summary>
+                                <span><i data-lucide="sprout"></i> Herbal Honey Stick</span>
+                                <i data-lucide="chevron-down" class="accordion-chevron"></i>
+                            </summary>
+                            <div class="accordion-body">
+                                <h4>Benefits of Herbal Honey</h4>
+                                <ul class="info-list">
+                                    <li>Honey blended with selected natural ingredients</li>
+                                    <li>Offers a distinctive taste experience</li>
+                                    <li>Commonly used as part of balanced diets</li>
+                                    <li>Convenient alternative to liquid honey</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="accordion">
+                            <summary>
+                                <span><i data-lucide="cherry"></i> Amla Honey Stick</span>
+                                <i data-lucide="chevron-down" class="accordion-chevron"></i>
+                            </summary>
+                            <div class="accordion-body">
+                                <h4>Benefits of Amla Honey</h4>
+                                <ul class="info-list">
+                                    <li>Improves Digestion</li>
+                                    <li>Nourishes Your Skin</li>
+                                    <li>Provides warmth to the body</li>
+                                    <li>Alleviates conditions of regular cold and cough</li>
+                                    <li>Improves the liver function</li>
+                                    <li>Prevents asthma</li>
+                                    <li>Purifies your body</li>
+                                    <li>Helps in treating infertility</li>
+                                    <li>Reduces signs of ageing</li>
+                                    <li>Improves the health of your hair</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-layout">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="assets/img4.jpeg" alt="Natural Pure Honey">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="about-badge">Our Mission</span>
+                    <h2>Nature's Sweetness, Redefined for Your Modern Life</h2>
+                    <p class="about-story-text">
+                        We focus on delivering convenient honey-based products that fit modern lifestyles.
+                        Our honey sticks are prepared with attention to quality, hygiene, and packaging standards
+                        to ensure a reliable and enjoyable experience for our customers.
+                    </p>
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                </div>
+            </div>
+
+            <div class="about-features">
+                <div class="feature-item stagger-1" data-animation="fade-up">
+                    <div class="feature-icon">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3>Modern Convenience</h3>
+                    <p>Designed for busy lifestyles, our honey sticks provide a mess-free way to enjoy natural sweetness
+                        anywhere, anytime.</p>
+                </div>
+                <div class="feature-item stagger-2" data-animation="fade-up">
+                    <div class="feature-icon">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>Quality & Hygiene</h3>
+                    <p>We maintain strict hygiene and packaging standards to ensure every stick is safe, fresh, and of
+                        the highest quality.</p>
+                </div>
+                <div class="feature-item stagger-3" data-animation="fade-up">
+                    <div class="feature-icon">
+                        <i data-lucide="smile"></i>
+                    </div>
+                    <h3>Reliable Experience</h3>
+                    <p>Our focus is on delivering a consistent and enjoyable experience, bringing nature's best to your
+                        modern routine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <!-- <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Gallery</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <i data-lucide="honey-pot" class="gallery-icon"></i>
+                    <p>Golden Nectar</p>
+                </div>
+                <div class="gallery-item">
+                    <i data-lucide="bee" class="gallery-icon"></i>
+                    <p>Beekeeping</p>
+                </div>
+                <div class="gallery-item">
+                    <i data-lucide="flower" class="gallery-icon"></i>
+                    <p>Fresh Harvest</p>
+                </div>
+                <div class="gallery-item">
+                    <i data-lucide="sparkles" class="gallery-icon"></i>
+                    <p>Pure Quality</p>
+                </div>
+                <div class="gallery-item">
+                    <i data-lucide="leaf" class="gallery-icon"></i>
+                    <p>Nature's Gift</p>
+                </div>
+                <div class="gallery-item">
+                    <i data-lucide="package" class="gallery-icon"></i>
+                    <p>Premium Packaging</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Testimonials Section -->
+    <!-- <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Customer Testimonials</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i data-lucide="star" class="star-fill"></i>
+                        <i data-lucide="star" class="star-fill"></i>
+                        <i data-lucide="star" class="star-fill"></i>
+                        <i data-lucide="star" class="star-fill"></i>
+                        <i data-lucide="star" class="star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"The best honey I've ever tasted! Pure, natural, and absolutely
+                        delicious."</p>
+                    <p class="testimonial-author">- Sarah Johnson</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <p class="testimonial-text">"Great quality and amazing customer service. Highly recommend!"</p>
+                    <p class="testimonial-author">- Michael Chen</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <p class="testimonial-text">"I love how transparent this company is about their sourcing. Trust is
+                        everything."</p>
+                    <p class="testimonial-author">- Emily Rodriguez</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-animation="reveal-up">
+                <h2>Get In Touch</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-content-text" data-animation="fade-right">
+                    <h3>We'd Love to Hear From You</h3>
+                    <p>Have questions about our honey sticks or want to place a bulk order? We're here to help! Whether
+                        you're curious about our natural sourcing process or need assistance with your purchase, feel
+                        free to reach out to us through any of these channels.</p>
+                    <p>Our team is dedicated to providing you with the best experience and the purest honey products. We
+                        typically respond within 24 hours.</p>
+                    <div class="contact-cta">
+                        <p><strong>Ready to order?</strong> The fastest way is via WhatsApp!</p>
+                    </div>
+                </div>
+
+                <div class="contact-info" data-animation="fade-left">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 90613 20202</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>savanixnatural@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="message-circle-more"></i>
+                        </div>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <a href="https://wa.me/9061320202" target="_blank">Click to chat on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/9061320202?text=Hi%20I%20want%20to%20know%20about%20Pureherbee" class="whatsapp-float"
+        target="_blank" rel="noopener noreferrer" title="Chat with us on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="white">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: Logo & Info -->
+                <div class="footer-column info-col">
+                    <div class="footer-logo">
+                        <img src="assets/logo.png" alt="Pureherbee Logo">
+                    </div>
+                    <!-- <p class="footer-tagline">I am Good for You</p> -->
+                    <div class="footer-address">
+                        <p>1051, Puthoor building, Changanacherry <br>
+                            Kerala-686101, INDIA</p>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-column">
+                    <h3 class="footer-title">QUICK LINKS</h3>
+                    <ul class="footer-links-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact & Social -->
+                <div class="footer-column contact-col">
+                    <h3 class="footer-title">CONTACT US</h3>
+                    <div class="footer-contact-info">
+                        <p><a href="mailto:savanixnatural@gmail.com">savanixnatural@gmail.com</a></p>
+                        <p>+91 90613 20202</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" title="Facebook">
+                            <i data-lucide="facebook"></i>
+                        </a>
+                        <a href="#" class="social-icon" title="Twitter">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon" title="Instagram">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon" title="Linkedin">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 Pureherbee. All rights reserved.</p>
+                <a href="#home" class="scroll-top-btn" title="Scroll to top">
+                    <i data-lucide="chevron-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
